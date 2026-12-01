@@ -1,15 +1,104 @@
 html {
-    background-color: rgb(6, 19, 56);
+    background-color: rgb(4, 10, 63);
 }
 
 body {
     font-size: 16px;
+    text-wrap: wrap;
+    font-family: Cambria;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url(../img/Wireframe.png);
+    background-repeat: repeat;
+    z-index: -0;
+    inset: 0;
+    margin: 0;
+    padding: 0;
+    background-size: 128px 128px;
 }
 
+/*GRID ELEMENTS*/
+.flex-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.flex-element {
+    flex-basis: auto;
+    justify-content: center;
+    justify-items: center;
+    
+    flex: 1 1 400px;
+    min-width: 0;
+}
+
+img {
+    display: block;
+    align-self: start;
+    width: 100%;
+    height: auto;
+    padding: 0.8rem;
+    margin: 5px;
+}
+
+
+/*HEADER ELEMENTS*/
 header {
     color:rgb(255, 246, 127);
-    text-align: center;
-    padding: 3rem;
+    background-image: url(../img/test\ for\ 339.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;  
+    
+    position: fixed;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+
+    border-top: 0;
+    border-bottom: 4px;
+    border-style: solid;
+    border-color: rgb(29, 48, 48);
+}
+
+.logo {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+}
+
+.header-logo {
+    flex-shrink: 0;
+    align-self: center;
+    height: 30px;
+    width: 30px;
+    padding-left: 1rem; 
+    padding-right: 1rem; 
+}
+
+.header-title {
+    white-space: nowrap;
+}
+
+.nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 0;
+
+    align-self: center;
+    justify-content: flex-end;
+}
+
+
+
+.button-input {
+    white-space: nowrap;
+    padding-left: 2rem; 
+    padding-right: 2rem; 
 }
 
 footer {
@@ -25,11 +114,19 @@ h2, h3, h4, h5, h6 {
 }
 
 .container {
-    display: block;
     background-color: rgb(6, 19, 56);
     margin-left: 4rem;
     margin-right: 4rem;
     padding: 2rem;
+}
+
+.box {
+    background-color: rgb(6, 19, 56);
+    width: 60%;
+    height: 60%;
+    aspect-ratio: 1 / 1;
+
+    object-fit: scale-down;
 }
 
 a {
@@ -37,10 +134,11 @@ a {
 }
 
 main {
-    background-color:rgb(51, 88, 88);
+    background-color:rgba(68, 180, 180, 0.3);
     padding: 3rem;
-    margin-left: 5rem;
-    margin-right: 5rem;
+    padding-top: 8rem;
+    margin-left: 4vw;
+    margin-right: 4vw;
 }
 
 .element {
@@ -51,8 +149,8 @@ main {
 }
 
 .element-content {
-    padding-left: 2rem;
-    padding-right: 2rem;
+    padding-left: 1.7vw;
+    padding-right: 1.7vw;
 }
 
 main .element .element-content p, code{
@@ -67,12 +165,20 @@ main .element .element-content .button-input{
 
 main{
     color: rgb(216, 216, 216);
+    font-family: Calibri;
+    font-weight: 100;
+    font-size: 18px;
+} 
+
+main p {
+    padding-bottom: 1rem;
 }
 
 main h1 {
     color:rgb(162, 255, 224);
     margin-top: 1rem;
     margin-bottom: 1rem;
+    padding: 1rem;
 }
 
 main h2 {

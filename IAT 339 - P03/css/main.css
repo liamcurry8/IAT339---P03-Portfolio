@@ -142,6 +142,7 @@ h2, h3, h4, h5, h6 {
 }
 
 .container {
+    display: flex;
     background-color: rgb(6, 19, 56);
     margin-left: 4rem;
     margin-right: 4rem;
@@ -219,4 +220,77 @@ main h3 {
 
 main h3, h4, h5, h6 {
     color:whitesmoke;
+}
+
+a[href=""] {
+    background-color:rgb(6, 19, 56);
+    border: 1px solid whitesmoke;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+
+input {
+    background-color:rgb(6, 19, 56);
+    border: 1px solid whitesmoke;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+
+input:hover {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
+}
+
+input:focus {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
+}
+
+input[type="text"] {
+    background-color:rgb(6, 19, 56);
+    border: 1px solid whitesmoke;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+
+input[type="text"]::placeholder {
+    color: whitesmoke;
+}
+
+input[type="text"]:hover {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
+}
+
+input[type="text"]:focus {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
+}
+
+.nav-buttons {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.nav-buttons .button-input {
+    display: inline-block;
+    text-decoration: none;
+    font-family: Cambria;
+    background-color:rgb(6, 19, 56);
+    border: 1px solid whitesmoke;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+
+.nav-buttons .button-input:hover {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
+}
+
+.nav-buttons .button-input:focus {
+    border: 1px solid rgb(255, 255, 255);
+    background-color:rgb(1, 135, 224);
 }

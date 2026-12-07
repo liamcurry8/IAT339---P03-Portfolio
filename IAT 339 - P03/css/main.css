@@ -1,20 +1,47 @@
 html {
     background-color: rgb(4, 10, 63);
+    
 }
 
 body {
     font-size: 16px;
     text-wrap: wrap;
     font-family: Cambria;
-    background-image: 
-        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-        url(../img/Wireframe.png);
-    background-repeat: repeat;
-    z-index: -0;
+
+    
+    
     inset: 0;
     margin: 0;
     padding: 0;
-    background-size: 128px 128px;
+}
+
+.background {
+    background-image: 
+        url("../img/Wireframe.png"),
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url("../img/IAT\ 339\ Background.png");
+
+    background-size: 10px 10px, cover, cover;
+    background-repeat: repeat, no-repeat, no-repeat;
+    background-attachment: fixed;
+}
+
+main {
+    padding-top: 8rem;
+    background-color:rgba(68, 180, 180, 0.4);
+    padding: 3rem;
+    margin-left: 5vw;
+    margin-right: 5vw; 
+}
+
+.large-space {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+section {
+    margin-left: 1vw;
+    margin-right: 1vw; 
 }
 
 /*GRID ELEMENTS*/
@@ -60,9 +87,9 @@ header {
     margin-right: -50vw;
 
     border-top: 0;
-    border-bottom: 4px;
+    border-bottom: 2px;
     border-style: solid;
-    border-color: rgb(29, 48, 48);
+    border-color: rgb(162, 255, 224);
 }
 
 .logo {
@@ -105,6 +132,7 @@ footer {
     color:rgb(255, 246, 127);
     text-align: center;
     padding: 3rem;
+    font-family: Calibri;
 }
 
 h2, h3, h4, h5, h6 {
@@ -131,14 +159,6 @@ h2, h3, h4, h5, h6 {
 
 a {
     color:rgb(0, 215, 253);
-}
-
-main {
-    background-color:rgba(68, 180, 180, 0.3);
-    padding: 3rem;
-    padding-top: 8rem;
-    margin-left: 4vw;
-    margin-right: 4vw;
 }
 
 .element {
@@ -179,6 +199,10 @@ main h1 {
     margin-top: 1rem;
     margin-bottom: 1rem;
     padding: 1rem;
+}
+
+section h1 {
+   border-bottom: 2px solid rgb(162, 255, 224); 
 }
 
 main h2 {

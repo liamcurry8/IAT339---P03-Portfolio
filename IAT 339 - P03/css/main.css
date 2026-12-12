@@ -320,3 +320,11 @@ input[type="text"]:focus {
     border: 1px solid rgb(255, 255, 255);
     background-color:rgb(1, 135, 224);
 }
+
+.font-calibri {
+    font-family: Calibri;
+}
+
+.font-cambria {
+    font-family: Cambria;
+}

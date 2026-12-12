@@ -11,18 +11,16 @@
 <body class="background">
 
     <header>
-        
         <div class="flex-row">
             <div class="logo flex-element">
                 <img class="header-logo" width="400" height="397" src="img/TestLogo.png" alt="A test asset logo I made for a passion project.">
                 <h1 class="header-title">Liam Curry</h1>
         
                 <nav class="nav-buttons">
-                    <a href="portfolio.html" class="button-input">Portfolio</a>
+                    <a href="portfolio.html" class="button-input">Bio</a>
+                    <a href="contact.html" class="button-input">Contact</a>
                     <a href="process_analysis.html" class="button-input">Graveyard Shift</a>
                     <a href="project_2.html" class="button-input">Deep Freeze</a>
-                    <a href="contact.html" class="button-input">Contact</a>
-                    <a href="style_guide.html" class="button-input">Style Guide</a>
             </nav>
         </div>
     </header>
@@ -78,29 +76,6 @@
 
 
             <section class="element">
-                <h3>Submit/Reset Buttons</h3>
-
-                <div class="element-content">
-                    <h4>Rendered Element:</h4>
-                    <div class="button-input">
-                        <input type="submit" class="submit-button" name="submit_button" value="Submit">
-                        <input type="reset" class="reset-button" name="reset_button" value="Reset">
-                    </div>
-
-                    <h4>CSS Selector:</h4>
-                    <p>.submit-button</p>
-                    <p>.reset-button</p>
-
-                    <h4>Sample code:</h4>
-                    <code class="container">
-                        &lt;input type="submit" class="submit-button" name="submit_button" value="Submit"&gt; <br>
-                        &lt;input type="reset" class="reset-button" name="reset_button" value="Reset"&gt;
-                    </code>
-                </div>
-            </section>
-
-
-            <section class="element">
                 <h3 class="header-margin2">Text Input Field with Label</h3>
 
                 <div class="element-content">
@@ -121,65 +96,6 @@
                     </code>
                 </div>
             </section>
-
-
-            <section class="element">
-                <h3>Radio Button with Label</h3>
-
-                <div class="element-content">
-                    <h4>Rendered Element:</h4>
-                    
-                    <div class="button-input">
-                        <input type="radio" class="radio-button" id="radio_button1" name="radio_button">
-                        <label for="radio_button1">Radio Button 1</label>
-                        <input type="radio" class="radio-button" id="radio_button2" name="radio_button">
-                        <label for="radio_button2">Radio Button 2</label>
-                        <input type="radio" class="radio-button" id="radio_button3" name="radio_button">
-                        <label for="radio_button3">Radio Button 3</label>
-                    </div>
-                    <h4>CSS Selector:</h4>
-                    <p>.radio-button</p>
-
-                    <h4>Sample code:</h4>
-                    <code class="container">
-                        &lt;div class="button-input"&gt; <br>
-                            &lt;input type="radio" class="radio-button" id="radio_button1" name="radio_button"&gt; <br>
-                            &lt;label for="radio_button1">Radio Button 1&lt;/label&gt; <br>
-                            &lt;input type="radio" class="radio-button" id="radio_button2" name="radio_button"&gt; <br>
-                            &lt;label for="radio_button2">Radio Button 1&lt;/label&gt; <br>
-                            &lt;input type="radio" class="radio-button" id="radio_button3" name="radio_button"&gt; <br>
-                            &lt;label for="radio_button3">Radio Button 1&lt;/label&gt; <br>
-                        &lt;/div&gt;
-                    </code>
-                </div>
-            </section>
-
-
-            <section class="element">
-                <h3>Image as a Link</h3>
-
-                <div class="element-content">
-                    <h4>Rendered Element:</h4>
-                    <figure class="button-input image-link">
-                        <a href="https://www.google.com/">
-                            <img src="img/TestLogo.png" alt="A test asset logo I made for a passion project.">
-                        </a>
-                    </figure>
-
-                    <h4>CSS Selector:</h4>
-                    <p>.image-link</p>
-
-                    <h4>Sample code:</h4>
-                    <code class="container">
-                        &lt;figure class="button-input image-link"&gt; <br>
-                        &lt;a href="https://www.google.com/"&gt; <br>
-                            &lt;img src="img/TestLogo.png" alt="A test asset logo I made for a passion project."&gt; <br>
-                        &lt;/a&gt;
-                    </figure>
-                    </code>
-                </div>
-            </section>
-
         </section>
 
 
@@ -193,7 +109,7 @@
                 <div class="element-content">
                     <h4>Rendered Element:</h4>
 
-                    <div class="container">
+                    <div>
                         <h1>Header 1</h1>
                         <h2>Header 2</h2>
                         <h3>Header 3</h3>
@@ -267,7 +183,7 @@
             <h2>Combined Elements</h2>
             <section class="element">
                 <h3>Bio Template</h3>
-                <section class="container">
+                <section>
                     <h3>Bio</h3>
                     <div class="element-content">
                         <p>
@@ -290,99 +206,97 @@
         
                 <div class="element-content">
 
-                    <h4>Rendered Element:</h4>
-                    <section class="container">
-                        <h3>Project Name</h3>
-        
+                    <section id="process_analysis">
+            <h1>Graveyard Shift</h1>
+
+
+            <section class="element">
+                <div class="flex-row">
+                    <div class="flex-element">
+                        <img class="box" src="img/Process_GS_TitleScreen.png" alt="The title screen of the game project Graveyard Shift.">
+                    </div>
+                    
+
+                    <div class="flex-element">
+                        
                         <div class="element-content">
-                            <h4>Project Requirements</h4>
+                            <h4>Description:</h4>
                             <p>
+                                A light horror visual novel/RPG about a janitor trapped in a supernatural office building, 
+                                who must face haunted supplies as well as the building itself to escape.
+                            </p> 
+
+                            <h4>Goal:</h4>
+                            <p>
+                                This project was made for SFU's IAT 313: Narrative and New Media course. 
+                            </p> 
+                            <p>
+                                I was assigned a course-long group project to write a story script, then adapt the script into an interactive experience. 
+                                Graveyard Shift was created from this and was made a visual novel for the narrative focused gameplay, and its use of dialogue options to give players
+                                a lot of story-based interactivity.
                             </p>
-        
-                            <h4>My Responsibilities</h4>
+                        
+                            <h4>My Responsibilities:</h4>
                             <p>
+                                I was responsible for Graveyard Shift’s concept, Acts 1 and 3A of the script's draft, and adapting the
+                                script into a visual novel. 
+                                I also directed the project, coded the narrative sections in Python, 
+                                created custom music/sound effects, and 3D modelled background images in Blender.
                             </p>
                         </div>
-        
-                        <h3>Process</h3>
-        
-                        <div class="element-content">
-                            <h4>Step 1</h4>
-                            <p>
-                            </p>
-                            <h4>Step 2</h4>
-                            <p>
-                            </p>
-        
-                            <h4>Step 3</h4>
-                            <p>
-                            </p>
-        
-                            <h4>Step 4</h4>
-                            <p>
-                            </p>
-                        </div>
-        
-                        <h3>Conclusion</h3>
-        
-                        <div class="element-content">
-                            <p>
-                            </p>
-                        </div>
-        
-                    </section>
+                    </div>
+                </div>
                 </div>
             </section>
         </section>
 
-        <!--<section id="branding">
+        <section id="branding">
             <h2>Branding</h2>
+
+            
+
+            <section class="element">
+                <h3>Imagery & Art Direction</h3>
+                <div class="element-content">
+                    <h4>Tone</h4>
+                    <p>My goal when creating this site was to create a highly atmospheric, mysterious tone to fit the mood of my projects shown, and also visually reinforce my passion for vast worlds and discovery that I explain in my bio.</p>
+                    <p>Despite this, my priority was to make these elements ambiguous, so they can either be read as neutral background patterns, or some kind of moody physical "environment".</p>
+
+                    <h4>Imagery</h4>
+                    <p>The imagery is meant to imply the feeling of a futuristic machine, or some kind of cyberspace. The background scan-line pattern is </p>
+
+                    <h4>Art Direction</h4>
+                    <p>The art direction was heavily inspired by the 2000's aesthetic "Metalheart", with how it shares a sci-fi, otherworldly feeling. Metalheart often depicts ambient voids that imply futuristic technology, commonly using neon colors, patterns such as scan-lines, and abstract metallic shapes.</p>
+                    <p>For assets such as the background and my logo, I used a mix of Blender, Figma, and Davinci Resolve to create them, as I had already similar templates for other passion projects that I could repurpose to make these. I thought this was a good idea, since using 3D renders and 
+                        more bold designs would be more visually/technically impressive to a potential employer.
+                    </p>
+                    <p>These kinds of interfaces showed up a lot in video games from my childhood, so I thought it was a way to show admiration for what inspires me, as well as just fitting the tone that I portray myself on this portfolio.</p>
+                </div>
+            </section>
 
             <section class="element">
                 <h3>Fonts</h3>
 
                 <div class="element-content">
-                    <h4></h4>
-                    <p></p>
+                    <h4 class="font-cambria">Cambria</h4>
+                    <p>Used for the logo.</p>
+                    <p>Following the sci-fi inspired theming, I thought this font had a shape that feels ordered and structured, similar to part numbers marked on the side of an industrial machine.</p>
+
+                    <h4>Calibri</h4>
+                    <p>Used for all other text.</p>
+                    <p>This font makes the body text still feel orderly, but in a cleaner and softer fashion than Cambria. Design-wise, its supposed to feel like a common "digital" font you would see on a computer, 
+                        as though it was literally displayed by a hologram screen. Lastly, I thought that this was highly readable which was needed for this font's role.</p>
                 </div>
             </section>
-
-
-            <section class="element">
-                <h3>Font Pairings</h3>
-
-                <div class="element-content">
-                    <p></p>
-                </div>
-            </section>
-
-
-            <section class="element">
-                <h3>Colour Palettes</h3>
-
-                <div class="element-content">
-                    <ul>
-                        <li></li>
-                        <li></li>
-                        <li></li>
-                    </ul>
-                </div>
-            </section>
-
-
-            <section class="element">
-                <h3>Imagery & Art Direction</h3>
-                <p></p>
-            </section>
-
-        </section>-->
+        </section>
     </main>
 
-
+    
     <footer>
         <p>Liam Curry</p>
         <p>liam8curry@gmail.com</p>
         <p>105-505-2931</p>
+        <a href="style_guide.html" class="button-input">Style Guide</a>
     </footer>
 
 </body>
